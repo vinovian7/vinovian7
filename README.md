@@ -11,13 +11,13 @@
   <br/><br/>
 
   <!-- Social Badges -->
-  <a href="https://linkedin.com/in/">
+  <a href="https://www.linkedin.com/in/vian-taufiq-848296388">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto: vinovian7@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://instagram.com/">
+  <a href="https://instagram.com/vian.vtn">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 
